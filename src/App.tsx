@@ -27,7 +27,7 @@ function App() {
 
       <div style={{ marginTop: '20px' }}>
         <h2>Icon Button (Accessible)</h2>
-        <Button aria-label="Delete item" style={{ backgroundColor: '#ef4444' }}>
+        <Button aria-label="Delete item" variant="danger">
           🗑️
         </Button>
       </div>
